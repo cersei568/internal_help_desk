@@ -5,7 +5,7 @@
 A professional, full-featured internal help desk application with ticket management, knowledge base, SLA tracking, and analytics.
 
 
-👉 Try the app: **[Demo Link (Streamlit)](https://halfmarathonapp.streamlit.app)**  
+👉 Try the app: **[Demo Link (Streamlit)](https://enterprisedesk.streamlit.app)**  
 👉 Explore the code: **[GitHub Repository](https://github.com/cersei568/internal_help_desk)**  
 
 
